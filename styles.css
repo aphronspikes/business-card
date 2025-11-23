@@ -1,0 +1,15 @@
+.card{
+    padding: 20px;
+    margin: 0 auto;
+    width: 400px;
+    background-color: #f77f00;
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    color: #003049;
+    border-bottom: 6px solid #d62828;
+}
+
+.avatar{
+    width: 150px; 
+}
